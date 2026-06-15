@@ -1,0 +1,44 @@
+[
+  {
+    "Id": 1,
+    "Nombre": "Juan Perez",
+    "Edad": 20,
+    "Promedio": 8.5
+  },
+  {
+    "Id": 3,
+    "Nombre": "Pedro Sanchez",
+    "Edad": 22,
+    "Promedio": 7.5
+  },
+  {
+    "Id": 6,
+    "Nombre": "Daniel Tola ",
+    "Edad": 22,
+    "Promedio": 7
+  },
+  {
+    "Id": 7,
+    "Nombre": "Daniel Rojas ",
+    "Edad": 22,
+    "Promedio": 9
+  },
+  {
+    "Id": 8,
+    "Nombre": "Pedro Suarez",
+    "Edad": 26,
+    "Promedio": 4
+  },
+  {
+    "Id": 9,
+    "Nombre": "Jesus Torrico",
+    "Edad": 20,
+    "Promedio": 6
+  },
+  {
+    "Id": 10,
+    "Nombre": "Diego Suarez",
+    "Edad": 19,
+    "Promedio": 7
+  }
+]
