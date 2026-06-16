@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Daniel\\source\\repos\\GestionEstudiantes1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FA5B4EBA-685F-46D7-8C5C-5E5FEB03B44A}|GestionEstudiantes1\\GestionEstudiantes1.csproj|c:\\users\\daniel\\source\\repos\\gestionestudiantes1\\gestionestudiantes1\\pages\\estudiantes\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FA5B4EBA-685F-46D7-8C5C-5E5FEB03B44A}|GestionEstudiantes1\\GestionEstudiantes1.csproj|solutionrelative:gestionestudiantes1\\pages\\estudiantes\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{FA5B4EBA-685F-46D7-8C5C-5E5FEB03B44A}|GestionEstudiantes1\\GestionEstudiantes1.csproj|c:\\users\\daniel\\source\\repos\\gestionestudiantes1\\gestionestudiantes1\\pages\\estudiantes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{FA5B4EBA-685F-46D7-8C5C-5E5FEB03B44A}|GestionEstudiantes1\\GestionEstudiantes1.csproj|solutionrelative:gestionestudiantes1\\pages\\estudiantes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5B4EBA-685F-46D7-8C5C-5E5FEB03B44A}|GestionEstudiantes1\\GestionEstudiantes1.csproj|c:\\users\\daniel\\source\\repos\\gestionestudiantes1\\gestionestudiantes1\\pages\\estudiantes\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5B4EBA-685F-46D7-8C5C-5E5FEB03B44A}|GestionEstudiantes1\\GestionEstudiantes1.csproj|solutionrelative:gestionestudiantes1\\pages\\estudiantes\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{FA5B4EBA-685F-46D7-8C5C-5E5FEB03B44A}|GestionEstudiantes1\\GestionEstudiantes1.csproj|c:\\users\\daniel\\source\\repos\\gestionestudiantes1\\gestionestudiantes1\\infrastructure\\jsonfileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -86,24 +86,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GestionEstudiantes1\\GestionEstudiantes1\\Pages\\Estudiantes\\Index.cshtml",
               "RelativeDocumentMoniker": "GestionEstudiantes1\\Pages\\Estudiantes\\Index.cshtml",
               "ToolTip": "C:\\Users\\Daniel\\source\\repos\\GestionEstudiantes1\\GestionEstudiantes1\\Pages\\Estudiantes\\Index.cshtml",
               "RelativeToolTip": "GestionEstudiantes1\\Pages\\Estudiantes\\Index.cshtml",
-              "ViewState": "AgIAAIgAAAAAAAAAAAAAAGsAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwJ0AAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-06-08T16:28:44.748Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Index.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\Daniel\\source\\repos\\GestionEstudiantes1\\GestionEstudiantes1\\Pages\\Estudiantes\\Index.cshtml.cs",
               "RelativeDocumentMoniker": "GestionEstudiantes1\\Pages\\Estudiantes\\Index.cshtml.cs",
@@ -124,8 +124,7 @@
               "RelativeToolTip": "GestionEstudiantes1\\Services\\EstudianteService.cs",
               "ViewState": "AgIAAKsAAAAAAAAAAAAywEAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-08T16:27:13.756Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-08T16:27:13.756Z"
             },
             {
               "$type": "Document",
@@ -137,8 +136,7 @@
               "RelativeToolTip": "GestionEstudiantes1\\Repositories\\EstudianteRepository.cs",
               "ViewState": "AgIAABsAAAAAAAAAAAAYwHoAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-08T16:26:11.704Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-08T16:26:11.704Z"
             },
             {
               "$type": "Document",
@@ -150,8 +148,7 @@
               "RelativeToolTip": "GestionEstudiantes1\\Validators\\EstudianteValidator.cs",
               "ViewState": "AgIAACAAAAAAAAAAAAAiwBkAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-08T16:22:58.523Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-08T16:22:58.523Z"
             },
             {
               "$type": "Document",
@@ -163,8 +160,7 @@
               "RelativeToolTip": "GestionEstudiantes1\\Infrastructure\\JsonFileService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-08T16:25:39.593Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-08T16:25:39.593Z"
             },
             {
               "$type": "Document",
@@ -176,8 +172,7 @@
               "RelativeToolTip": "GestionEstudiantes1\\Data\\estudiantes.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-11T22:09:33.286Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-11T22:09:33.286Z"
             },
             {
               "$type": "Document",

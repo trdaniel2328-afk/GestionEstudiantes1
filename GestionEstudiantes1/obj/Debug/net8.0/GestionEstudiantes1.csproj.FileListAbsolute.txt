@@ -32,3 +32,4 @@ C:\Users\Daniel\source\repos\GestionEstudiantes1\GestionEstudiantes1\obj\Debug\n
 C:\Users\Daniel\source\repos\GestionEstudiantes1\GestionEstudiantes1\obj\Debug\net8.0\GestionEstudiantes1.genruntimeconfig.cache
 C:\Users\Daniel\source\repos\GestionEstudiantes1\GestionEstudiantes1\obj\Debug\net8.0\ref\GestionEstudiantes1.dll
 C:\Users\Daniel\source\repos\GestionEstudiantes1\GestionEstudiantes1\bin\Debug\net8.0\Data\estudiantes.json
+C:\Users\Daniel\source\repos\GestionEstudiantes1\GestionEstudiantes1\obj\Debug\net8.0\GestionEstudiantes1.sourcelink.json

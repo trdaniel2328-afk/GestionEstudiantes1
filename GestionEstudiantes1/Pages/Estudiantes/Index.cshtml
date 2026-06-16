@@ -144,25 +144,12 @@
                 </div>
 
                 <div class="col-md-2 align-self-end">
-                    @if (Model.ModoEdicion)
-                    {
-                        <input type="hidden" asp-for="IdEdicion" />
 
-                        <button type="submit"
-                                asp-page-handler="Update"
-                                class="btn btn-success">
-                            Guardar Cambios
-                        </button>
-                    }
-                    else
-                    {
+                    <button type="submit"
+                            class="btn btn-primary">
+                        Agregar
+                    </button>
 
-                        @* BOTON AGREGAR *@
-                        <button type="submit"
-                                class="btn btn-primary">
-                            Agregar
-                        </button>
-                    }
                 </div>
 
             </div>
@@ -320,7 +307,87 @@
     </div>
 }
 
+<div class="modal fade" id="editarModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Editar Estudiante</h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+            </div>
+
+            <form method="post" asp-page-handler="Update">
+
+                <div class="modal-body">
+
+                    <input type="hidden" asp-for="IdEdicion" />
+
+                    <div class="mb-3">
+                        <label>Nombre</label>
+
+                        <input asp-for="NuevoEstudiante.Nombre"
+                               class="form-control" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Edad</label>
+
+                        <input asp-for="NuevoEstudiante.Edad"
+                               class="form-control"
+                               type="number" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Promedio</label>
+
+                        <input asp-for="NuevoEstudiante.Promedio"
+                               class="form-control"
+                               type="number"
+                               step="0.01" />
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="button"
+                            class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+                        Cancelar
+                    </button>
+
+                    <button type="submit"
+                            class="btn btn-success">
+                        Guardar Cambios
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+</div>
+
 @section Scripts
 {
     <partial name="_ValidationScriptsPartial" />
+
+    @if (Model.ModoEdicion)
+    {
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+
+                var modal =
+                    new bootstrap.Modal(
+                        document.getElementById('editarModal'));
+
+                modal.show();
+            });
+        </script>
+    }
 }
